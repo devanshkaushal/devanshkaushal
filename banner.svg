@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Devansh Kaushal. I take things from zero to traction.">
+  <defs>
+    <filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="#EFEBDF"/>
+  <circle cx="1080" cy="40" r="150" fill="#8FBFA5" opacity=".55" filter="url(#b)"/>
+  <circle cx="160" cy="300" r="130" fill="#E6C98F" opacity=".55" filter="url(#b)"/>
+  <text x="64" y="104" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="18" letter-spacing="3" fill="#1F4D3A">DEVANSH KAUSHAL</text>
+  <text x="64" y="176" font-family="Georgia, 'Times New Roman', serif" font-size="54" fill="#16150F">I take things from zero to traction.</text>
+  <text x="64" y="228" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3A372E">Founder, Under20s · Search &amp; audience strategist · Mechatronics engineer</text>
+</svg>
